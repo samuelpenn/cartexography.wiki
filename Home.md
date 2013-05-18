@@ -1,5 +1,5 @@
 Welcome to the hexweb wiki!
 
-![Example map](https://github.com/samuelpenn/hexweb/blob/master/screenshots/screenshot_02.jpg)
+![Example map](https://raw.github.com/samuelpenn/hexweb/master/screenshots/screenshot_02.jpg)
 
 [[Terrain]]
