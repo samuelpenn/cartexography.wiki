@@ -24,10 +24,26 @@ Shallow water with sand banks or hidden rocks common.
 
 Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
 
-## Shrubland
+### Shrubland / Heath
 
 Dominated by low growing woody plants. May be on the way towards woodland.
 
-## Woodland
+### Moors
+
+Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
+
+### Woodland
 
 Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
+
+### Mixed Forest
+
+Heavily wooded temperate biome. Difficult to travel through due to the number of trees.
+
+### Hills
+
+Grassy, rolling hills.
+
+### Foothills
+
+High hills, tend to be craggier than standard hills, halfway to being mountains. 
