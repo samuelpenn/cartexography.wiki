@@ -2,18 +2,24 @@
 
 These hex types are primarily water.
 
+![Ocean](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/ocean.png)
 **Ocean** - Deep ocean. Generally more dangerous to sail across than _sea_.
 
+![Sea](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/sea.png)
 **Sea** - Coastal waters, generally shallow and less dangerous than ocean waters. Can be navigated with smaller vessels with ease.
 
+![Ice](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/ice.png)
 **Ice** - Permanent ice sheets.
 
+![Sand banks](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/sandbanks.png)
 **Sand banks** - Shallow water with sand banks or hidden rocks common. Will generally only be found near _sea_ hexes, not _ocean_ hexes.
 
 ### Temperate
 
+![Grassland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/grass.png)
 **Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
 
+![Cropland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/cropland.png)
 **Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here.
 
 **Heath** - Flat shrubland dominated by low growing woody plants. May be on the way towards woodland.
