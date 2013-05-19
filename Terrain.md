@@ -22,7 +22,9 @@ These hex types are primarily water.
 
 **Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
-**Mixed Forest** - Heavily wooded temperate biome. Difficult to travel through due to the number of trees.
+**Mixed Forest** - Moderately wooded temperate biome. Travel is of moderately difficulty, but there are paths and trails.
+
+**Dense Forest** - Heavily wooded temperate biome. Difficult to travel through due to the number of trees. Few trails.
 
 **Hills** - Grassy, rolling hills.
 
