@@ -43,6 +43,12 @@ These hex types are primarily water.
 ![Foothills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/foothills.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
+![Marsh](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/marsh.png)
+**Marsh** - Wetlands consisting of grasses and reeds, plus possibly shrubs.
+
+![Swamp](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/swamp.png)
+**Swamp** - Similar to marsh, swamps are dominated by trees
+
 ### Mountains
 
 ![Montane Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/montane_forest.png)
@@ -53,6 +59,10 @@ These hex types are primarily water.
 
 ![High Mountains](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/mountains_high.png)
 **High Mountains** - High mountains, above the tree line.
+
+![Volcano](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/volcano.png)
+**Volcano** - One or more volcanoes.
+
 
 ### Cold
 
