@@ -1,20 +1,20 @@
-## Water
+### Water
 
-Water hexes.
+These hex types are primarily water.
 
-### Ocean
+#### Ocean
 
 Deep ocean.
 
-### Sea
+#### Sea
 
 Coastal waters.
 
-### Ice
+#### Ice
 
 Permanent ice sheets.
 
-### Sand banks
+#### Sand banks
 
 Shallow water with sand banks or hidden rocks common.
 
