@@ -14,6 +14,8 @@ These hex types are primarily water.
 
 **Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
 
+**Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here.
+
 **Heath** - Flat shrubland dominated by low growing woody plants. May be on the way towards woodland.
 
 **Moors** - Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
