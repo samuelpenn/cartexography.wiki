@@ -83,3 +83,20 @@ These hex types are primarily water.
 
 ![Icy Mountains](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/mountains_ice.png)
 **Icy Mountains** - Mountains in Arctic climatic zone. They will either be mountains of ice, or rock mountains covered in ice and snow.
+
+### Warm
+
+![Tropical Rainforest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/rainforest_tropical.png)
+**Tropical Rainforest** - Rainforests are warm and incredibly wet, having a high annual rainfall. They will have mostly evergreen trees, and due to the thick canopy tend to have little ground vegetation.
+
+![Jungle](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/jungle.png)
+**Jungle** - Jungle is generally found in tropical climes, and is categorised by dense ground vegetation. Jungle tends to have little canopy, and is found around the edges of rainforests, or along the banks of rivers. Once trees begin to grow, and a canopy develops, the jungle will give way to rainforest as ground vegetation dies off due to lack of sunlight.
+
+![Dry Grassland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/dry.png)
+**Dry Grassland** - Savannah, dry grassland with few trees, found in hotter climes, often close to desert.
+
+![Sand Desert](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/desert_sand.png)
+**Sand Desert** - Stereotypical desert, with sand dunes, no water and little or no vegetation.
+
+![Rock Desert](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/desert_rock.png)
+**Rock Desert** - Rocky desert. Little or no sand and vegetation.
