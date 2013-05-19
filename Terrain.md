@@ -29,3 +29,13 @@ These hex types are primarily water.
 **Hills** - Grassy, rolling hills.
 
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
+
+### Cold
+
+**Boreal forest** - Closed canopy needleleaf forests south of the tundra. Tend to give way to Taiga to the north.
+
+**Taiga** - Open forest on the edge of the Tundra. Tends to merge with Boreal forest to the south, and Tundra to the north. Such woodland is on the edge of the Tundra, so trees are sparse.
+
+**Tundra** - Tundra.
+
+**Snow** - Permanent, or near permanent, snow cover. Antarctica for example.
