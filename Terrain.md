@@ -40,16 +40,28 @@ These hex types are primarily water.
 ![Montane Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/montane_forest.png)
 **Montane Forest** - Mountainous forest, mostly needleleaf.
 
+![Hills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/hills.png)
 **Hills** - Grassy, rolling hills. May have some light tree cover.
 
+![Foothills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/Foothills.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
 ### Cold
 
+![Boreal Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/boreal_forest.png)
 **Boreal forest** - Closed canopy needleleaf forests south of the tundra. Tend to give way to Taiga to the north.
 
+![Taiga](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/taiga.png)
 **Taiga** - Open forest on the edge of the Tundra. Tends to merge with Boreal forest to the south, and Tundra to the north. Such woodland is on the edge of the Tundra, so trees are sparse.
 
+![Tundra](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/tundra.png)
 **Tundra** - Tundra.
 
+![Snow](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/snow.png)
 **Snow** - Permanent, or near permanent, snow cover. Antarctica for example.
+
+![Ice](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/ice.png)
+**Ice** - Ice sheet.
+
+![Icy Mountains](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/mountains_ice.png)
+**Icy Mountains** - Mountains in Arctic climatic zone. They will either be mountains of ice, or rock mountains covered in ice and snow.
