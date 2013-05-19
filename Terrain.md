@@ -31,10 +31,13 @@ These hex types are primarily water.
 ![Woods](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/woods.png)
 **Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
+![Broadleaf Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/broadleaf_forest.png)
 **Broadleaf Forest** - Temperate forest, with connecting canopy cover. Mostly made up of broadleaf deciduous trees.
 
+![Needleleaf Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/needleleaf_forest.png)
 **Needleleaf Forest** - Colder forest, with connecting canopy cover. Mostly made up of broadleaf evergreen trees.
 
+![Montane Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/montane_forest.png)
 **Montane Forest** - Mountainous forest, mostly needleleaf.
 
 **Hills** - Grassy, rolling hills. May have some light tree cover.
