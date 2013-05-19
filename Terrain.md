@@ -22,11 +22,13 @@ These hex types are primarily water.
 
 **Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
-**Mixed Forest** - Moderately wooded temperate biome. Travel is of moderately difficulty, but there are paths and trails.
+**Broadleaf Forest** - Temperate forest, with connecting canopy cover. Mostly made up of broadleaf deciduous trees.
 
-**Dense Forest** - Heavily wooded temperate biome. Difficult to travel through due to the number of trees. Few trails.
+**Needleleaf Forest** - Colder forest, with connecting canopy cover. Mostly made up of broadleaf evergreen trees.
 
-**Hills** - Grassy, rolling hills.
+**Montane Forest** - Mountainous forest, mostly needleleaf.
+
+**Hills** - Grassy, rolling hills. May have some light tree cover.
 
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
