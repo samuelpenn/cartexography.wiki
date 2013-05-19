@@ -43,7 +43,7 @@ These hex types are primarily water.
 ![Hills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/hills.png)
 **Hills** - Grassy, rolling hills. May have some light tree cover.
 
-![Foothills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/Foothills.png)
+![Foothills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/foothills.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
 ### Cold
