@@ -37,14 +37,22 @@ These hex types are primarily water.
 ![Needleleaf Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/needleleaf_forest.png)
 **Needleleaf Forest** - Colder forest, with connecting canopy cover. Mostly made up of broadleaf evergreen trees.
 
-![Montane Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/montane_forest.png)
-**Montane Forest** - Mountainous forest, mostly needleleaf.
-
 ![Hills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/hills.png)
 **Hills** - Grassy, rolling hills. May have some light tree cover.
 
 ![Foothills](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/foothills.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
+
+### Mountains
+
+![Montane Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/montane_forest.png)
+**Montane Forest** - Mountainous forest, mostly needleleaf.
+
+![Mountains](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/mountains.png)
+**Mountains** - Mountainous terrain. 
+
+![High Mountains](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/mountains_high.png)
+**High Mountains** - High mountains, above the tree line.
 
 ### Cold
 
