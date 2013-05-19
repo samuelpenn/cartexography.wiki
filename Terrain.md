@@ -2,48 +2,26 @@
 
 These hex types are primarily water.
 
-#### Ocean
+**Ocean** - Deep ocean. Generally more dangerous to sail across than _sea_.
 
-Deep ocean.
+**Sea** - Coastal waters, generally shallow and less dangerous than ocean waters. Can be navigated with smaller vessels with ease.
 
-#### Sea
+**Ice** - Permanent ice sheets.
 
-Coastal waters.
+**Sand banks** - Shallow water with sand banks or hidden rocks common. Will generally only be found near _sea_ hexes, not _ocean_ hexes.
 
-#### Ice
+### Temperate
 
-Permanent ice sheets.
+**Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
 
-#### Sand banks
+**Heath** - Flat shrubland dominated by low growing woody plants. May be on the way towards woodland.
 
-Shallow water with sand banks or hidden rocks common.
+**Moors** - Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
 
-## Temperate
+**Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
-### Grassland
+**Mixed Forest** - Heavily wooded temperate biome. Difficult to travel through due to the number of trees.
 
-Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
+**Hills** - Grassy, rolling hills.
 
-### Shrubland / Heath
-
-Dominated by low growing woody plants. May be on the way towards woodland.
-
-### Moors
-
-Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
-
-### Woodland
-
-Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
-
-### Mixed Forest
-
-Heavily wooded temperate biome. Difficult to travel through due to the number of trees.
-
-### Hills
-
-Grassy, rolling hills.
-
-### Foothills
-
-High hills, tend to be craggier than standard hills, halfway to being mountains. 
+**Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
