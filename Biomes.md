@@ -1,6 +1,6 @@
 An attempt to rationalise what we have.
 
-## Climate
+### Climate
 
 * Temperate - Temperate clime, central European.
 * Boreal - Sub-Arctic
@@ -8,7 +8,7 @@ An attempt to rationalise what we have.
 * Tropical - Warm, wet.
 * Desert - Warm, dry.
 
-## Terrain
+### Terrain
 
 * Sea
 * Flat
@@ -16,7 +16,7 @@ An attempt to rationalise what we have.
 * Foothills
 * Mountains
 
-## Vegetation
+### Vegetation
 
 * Barren - Little or no grass cover.
 * Grassland - Grass.
