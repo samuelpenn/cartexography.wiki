@@ -1,3 +1,5 @@
+Definition of the terrain types used. See also [[biomes]].
+
 ### Water
 
 These hex types are primarily water.
