@@ -26,6 +26,8 @@ An attempt to rationalise what we have.
 
 ## Simple Terrain
 
+This set of terrain is designed to be a basic set of the primary types, missing out a lot of the complex combinations that are present in the standard set. They are also the first set to be defined using xcf format, to see how that goes. The images are also larger for better resolution.
+
 ![Sea](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/simple/terrain/sea.png)
 Sea - Fresh or salt water sea, lake or ocean.
 
