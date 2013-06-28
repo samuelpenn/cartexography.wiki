@@ -35,7 +35,7 @@ Grassland - Temperate grassland.
 ![Shrubland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/simple/terrain/shrubland.png)
 Shrubland - Temperate shrubs, mixture of grasses and woody shrubs.
 
-![Woodland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/simple/terrain/broadleaf_woodland.png)
+![Woodland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/simple/terrain/broadleaf_woods.png)
 Woodland - Temperate broadleaf woodland.
 
 ![Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/simple/terrain/broadleaf_forest.png)
