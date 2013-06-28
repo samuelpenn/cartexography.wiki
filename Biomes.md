@@ -23,3 +23,12 @@ An attempt to rationalise what we have.
 * Shrubland - Short woody plants, few or no trees.
 * Woods - Light tree cover.
 * Forest - Thick tree cover.
+
+## Simple Terrain
+
+* Sea - Fresh or salt water sea, lake or ocean.
+* Grassland - Temperate grassland.
+* Shrubland - Temperate shrubs, mixture of grasses and woody shrubs.
+* Woodland - Temperate broadleaf woodland.
+* Forest - Temperate broadleaf forest.
+* Hills - Hilly grassland.
