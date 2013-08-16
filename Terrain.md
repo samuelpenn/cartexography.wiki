@@ -24,14 +24,14 @@ These hex types are primarily water.
 ![Cropland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/cropland.png)
 **Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here.
 
-![Heath](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/heath.png)
-**Heath** - Flat shrubland dominated by low growing woody plants. May be on the way towards woodland.
+![Shrubland](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/shrubland.png)
+**Shrubland** - Also called heathland, flat grassy lands dominated by low growing woody plants. May be on the way towards woodland.
 
-![Moors](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/moors.png)
+![Moors](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/shrubland.png)
 **Moors** - Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
 
-![Woods](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/woods.png)
-**Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
+![Woods](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/broadleaf_woods.png)
+**Broadleaf Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
 ![Broadleaf Forest](https://raw.github.com/samuelpenn/hexweb/master/hexweb/web-app/images/style/standard/terrain/broadleaf_forest.png)
 **Broadleaf Forest** - Temperate forest, with connecting canopy cover. Mostly made up of broadleaf deciduous trees.
