@@ -1,6 +1,6 @@
-Welcome to the hexweb wiki!
+Welcome to the Cartexography wiki!
 
-![Example map](https://raw.github.com/samuelpenn/hexweb/master/screenshots/screenshot_02.jpg)
+![Example map](https://raw.github.com/samuelpenn/cartexography/master/screenshots/screenshot_03.jpg)
 
 * [[Terrain]]
 * [[Sparse Maps]]
