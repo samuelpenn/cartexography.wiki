@@ -5,3 +5,4 @@ Welcome to the **Cartexography** wiki! Cartexography is a web based mapping tool
 * [[Terrain]]
 * [[Sparse Maps]]
 * [[UX]]
+* [[API]]
