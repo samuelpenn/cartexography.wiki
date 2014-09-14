@@ -2,6 +2,7 @@ Welcome to the **Cartexography** wiki! Cartexography is a web based mapping tool
 
 ![Example map](https://raw.github.com/samuelpenn/cartexography/master/screenshots/screenshot_03.jpg)
 
+* [[Screenshots]]
 * [[Terrain]]
 * [[Sparse Maps]]
 * [[UX]]
