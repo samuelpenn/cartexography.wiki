@@ -8,3 +8,8 @@ When painting a new terrain, the variant will be chosen pseudo-randomly out of t
 
 Re-painting the same hex with the same terrain will result in no change in variant.
 
+## Implementation (client)
+
+If variant brush is +ve, then always paint with that variant.
+
+If variant brush is -1, then keep the variant unchanged unless the terrain type is changing. If terrain type is changing, then select pseudo-random variant out of those available.
