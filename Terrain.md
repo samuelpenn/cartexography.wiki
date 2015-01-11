@@ -4,7 +4,7 @@ Definition of the terrain types used. See also [[biomes]].
 
 These hex types are primarily water.
 
-![Ocean](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ocean.png)
+![Ocean](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/hires/terrain/ocean_0.png)
 **Ocean** - Deep ocean. Generally more dangerous to sail across than _sea_.
 
 ![Sea](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/sea.png)
