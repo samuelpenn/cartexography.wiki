@@ -18,10 +18,10 @@ These hex types are primarily water.
 
 ### Temperate
 
-![Grassland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/grass.png)
+![Grassland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/grass_0.png)
 **Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers. Counts as _Clear_ terrain for movement.
 
-![Cropland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/cropland.png)
+![Cropland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/cropland_0.png)
 **Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here. Counts as _Clear_ terrain for movement.
 
 ![Shrubland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/shrubland_0.png)
@@ -45,25 +45,22 @@ These hex types are primarily water.
 ![Foothills](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/foothills_0.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
-![Marsh](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/marsh.png)
+![Marsh](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/marsh_0.png)
 **Marsh** - Wetlands consisting of grasses and reeds, plus possibly shrubs.
 
-![Swamp](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/swamp.png)
+![Swamp](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/swamp_0.png)
 **Swamp** - Similar to marsh, swamps are dominated by trees
 
 ### Mountains
 
-![Montane Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/montane_forest.png)
+![Montane Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/montane_forest_0.png)
 **Montane Forest** - Mountainous forest, mostly needleleaf.
 
-![Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains.png)
+![Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains_0.png)
 **Mountains** - Mountainous terrain. 
 
-![High Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains_high.png)
+![High Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains_high_0.png)
 **High Mountains** - High mountains, above the tree line.
-
-![Volcano](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/volcano.png)
-**Volcano** - One or more volcanoes.
 
 
 ### Cold
