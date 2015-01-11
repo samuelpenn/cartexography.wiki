@@ -65,37 +65,37 @@ These hex types are primarily water.
 
 ### Cold
 
-![Boreal Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/boreal_forest.png)
+![Boreal Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/boreal_forest_0.png)
 **Boreal forest** - Closed canopy needleleaf forests south of the tundra. Tend to give way to Taiga to the north.
 
-![Taiga](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/taiga.png)
+![Taiga](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/boreal_woods_0.png)
 **Taiga** - Open forest on the edge of the Tundra. Tends to merge with Boreal forest to the south, and Tundra to the north. Such woodland is on the edge of the Tundra, so trees are sparse.
 
-![Tundra](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/tundra.png)
+![Tundra](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/tundra_0.png)
 **Tundra** - Tundra.
 
-![Snow](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/snow.png)
+![Snow](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/snow_0.png)
 **Snow** - Permanent, or near permanent, snow cover. Antarctica for example.
 
-![Ice](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ice.png)
+![Ice](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ice_0.png)
 **Ice** - Ice sheet.
 
-![Icy Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains_ice.png)
+![Icy Mountains](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/mountains_ice_0.png)
 **Icy Mountains** - Mountains in Arctic climatic zone. They will either be mountains of ice, or rock mountains covered in ice and snow.
 
 ### Warm
 
-![Tropical Rainforest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/rainforest_tropical.png)
-**Tropical Rainforest** - Rainforests are warm and incredibly wet, having a high annual rainfall. They will have mostly evergreen trees, and due to the thick canopy tend to have little ground vegetation.
+![Tropical Woods](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/tropical_woods_0.png)
+**Tropical Woods** - Rainforests are warm and incredibly wet, having a high annual rainfall. They will have mostly evergreen trees.
 
-![Jungle](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/jungle.png)
-**Jungle** - Jungle is generally found in tropical climes, and is categorised by dense ground vegetation. Jungle tends to have little canopy, and is found around the edges of rainforests, or along the banks of rivers. Once trees begin to grow, and a canopy develops, the jungle will give way to rainforest as ground vegetation dies off due to lack of sunlight.
+![Tropical Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/tropical_forest_0.png)
+**Tropicle Forest** - Rainforests are warm and incredibly wet, having a high annual rainfall. They will have mostly evergreen trees, and due to the thick canopy tend to have little ground vegetation.
 
-![Dry Grassland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/dry.png)
+![Dry Grassland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/grass_dry_0.png)
 **Dry Grassland** - Savannah, dry grassland with few trees, found in hotter climes, often close to desert.
 
-![Sand Desert](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/desert_sand.png)
+![Sand Desert](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/desert_sand_0.png)
 **Sand Desert** - Stereotypical desert, with sand dunes, no water and little or no vegetation.
 
-![Rock Desert](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/desert_rock.png)
+![Rock Desert](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/desert_rock_0.png)
 **Rock Desert** - Rocky desert. Little or no sand and vegetation.
