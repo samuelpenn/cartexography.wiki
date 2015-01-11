@@ -19,30 +19,30 @@ These hex types are primarily water.
 ### Temperate
 
 ![Grassland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/grass.png)
-**Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers.
+**Grassland** - Temperate meadows or grassland, dominated by non-woody vegetation such as grasses and flowers. Counts as _Clear_ terrain for movement.
 
 ![Cropland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/cropland.png)
-**Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here.
+**Cropland** - Heavily farmed hex. Few trees unless they are managed orchards, fields and pasture. Will tend to have plenty of minor roads or trails to make travel easy. If there are no major villages or towns nearby, there will be small farmsteads here. Counts as _Clear_ terrain for movement.
 
-![Shrubland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/shrubland.png)
-**Shrubland** - Also called heathland, flat grassy lands dominated by low growing woody plants. May be on the way towards woodland.
+![Shrubland](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/shrubland_0.png)
+**Shrubland** - Also called heathland, flat grassy lands dominated by low growing woody plants. May be on the way towards woodland. Counts as _Rough_ terrain for movement.
 
-![Moors](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/shrubland.png)
-**Moors** - Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees.
+![Moors](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/shrubland_hills_0.png)
+**Moors** - Hilly shrubland. Well drained, biome is made up of grasses and shrubs with few trees. Counts as both _Hilly_ and _Rough_ terrain for movement.
 
-![Woods](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/broadleaf_woods.png)
+![Woods](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/broadleaf_woods_0.png)
 **Broadleaf Woodland** - Lightly wooded temperate biome. Reasonably easy to travel through, due to trees keeping down the amount of ground vegetation.
 
-![Broadleaf Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/broadleaf_forest.png)
+![Broadleaf Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/broadleaf_forest_0.png)
 **Broadleaf Forest** - Temperate forest, with connecting canopy cover. Mostly made up of broadleaf deciduous trees.
 
-![Needleleaf Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/needleleaf_forest.png)
+![Needleleaf Forest](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/needleleaf_forest_0.png)
 **Needleleaf Forest** - Colder forest, with connecting canopy cover. Mostly made up of broadleaf evergreen trees.
 
-![Hills](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/hills.png)
+![Hills](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/hills_0.png)
 **Hills** - Grassy, rolling hills. May have some light tree cover.
 
-![Foothills](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/foothills.png)
+![Foothills](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/foothills_0.png)
 **Foothills** - High hills, tend to be craggier than standard hills, halfway to being mountains. 
 
 ![Marsh](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/marsh.png)
