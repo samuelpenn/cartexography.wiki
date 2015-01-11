@@ -4,17 +4,17 @@ Definition of the terrain types used. See also [[biomes]].
 
 These hex types are primarily water.
 
-![Ocean](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/hires/terrain/ocean_0.png)
+![Ocean](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ocean_0.png)
 **Ocean** - Deep ocean. Generally more dangerous to sail across than _sea_.
 
-![Sea](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/sea.png)
+![Sea](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/sea_0.png)
 **Sea** - Coastal waters, generally shallow and less dangerous than ocean waters. Can be navigated with smaller vessels with ease.
 
-![Ice](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ice.png)
+![Ice](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/ice_0.png)
 **Ice** - Permanent ice sheets.
 
-![Sand banks](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/sandbanks.png)
-**Sand banks** - Shallow water with sand banks or hidden rocks common. Will generally only be found near _sea_ hexes, not _ocean_ hexes.
+![Islands](https://raw.github.com/samuelpenn/cartexography/master/cartexography/web-app/images/style/standard/terrain/islands_grass_0.png)
+**Grass Islands** - Temperate grassy islands.
 
 ### Temperate
 
